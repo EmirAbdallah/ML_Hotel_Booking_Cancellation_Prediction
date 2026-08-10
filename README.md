@@ -58,3 +58,6 @@ This project builds a classification model to predict `is_canceled` for a bookin
 ## Author
 
 Emir Abdallah
+
+## Presentation Video (in Bahasa Indonesia)
+[Watch the video presentation here](https://drive.google.com/file/d/1MjrGGPCig70bBmK9GFwrHeV5Z4J2NsYv/view?usp=drive_link)
